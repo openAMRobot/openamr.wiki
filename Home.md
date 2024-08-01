@@ -1,3 +1,10 @@
+
+# OpenAMR project
+## Getting started
+
+This document is a comprehensive guide for setting up the openAMR platform, an innovative mobile platform for various purposes. Based on the Linorobot, this guide walks users through the installation process.
+
+## Instal SoftWare
 **1\. Install Ubuntu 20.04**
 
 **Preparation:**
