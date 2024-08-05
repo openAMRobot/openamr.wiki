@@ -21,7 +21,7 @@ This document is a comprehensive guide for setting up the openAMR platform, an i
 *   Ensure you have an internet connection on both computers.
     
 
-**2.1 Install rosme Repository**
+**2.1 Install rosme repository**
 
 1.  Open a terminal window on both computers (robot's computer and development computer).
     
@@ -46,7 +46,7 @@ This downloads the rosme repository and runs its installation script.
 
 **2.2 Install Robot Packages and Repositories (some scripts may be deprecated, we are working on them)**
 
-**Robot's Computer:**
+**Robot's computer:**
 
 Switch to your home directory:
 
@@ -58,13 +58,13 @@ Clone the lino_install repository and navigate to it:
 
         cd lino_install
 
-Run the installation script, with specific params for OpenAMR (2wd rplidar):
+Run the installation script, with specific params for openAMR (2wd rplidar):
 
         ./install 2wd rplidar
 
 This script downloads and installs the necessary ROS packages and dependencies for your robot's configuration.
 
-**Development Computer:**
+**Development computer:**
 
 Navigate to your catkin workspace's src directory (replace ~/catkin_ws/src with the actual path):
 
@@ -88,7 +88,7 @@ Build the catkin workspace:
 
 This compiles the downloaded ROS packages.
 
-**2.3 Network Setup**
+**2.3 Network setup**
 
 On both the robot's computer and development computer, run the following command to get the current network details (IP addresses):
 
@@ -114,7 +114,7 @@ Add the following lines (replace with the actual IP address of your robot):
 *   Save the changes and close the editor (Ctrl+O, then Ctrl+X).
     
 
-1.  **Development Computer:**
+1.  **Development computer:**
     
 Repeat the steps above to edit the .bashrc file.
         
@@ -135,7 +135,7 @@ Source the .bashrc file on both computers to apply the environment variables:
 
         source ~/.bashrc
 
-**2.4 udev Rules**
+**2.4 udev rules**
 
 **Purpose:**
 
