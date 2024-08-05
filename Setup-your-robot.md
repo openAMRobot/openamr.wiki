@@ -105,31 +105,29 @@ By following these steps, you'll ensure that your openAMR TFs are configured cor
 --------------------------
 Creating accurate maps, achieving reliable robot localization within those maps, and executing efficient navigation are fundamental capabilities for any autonomous robot. Before attempting complex tasks, it's crucial to ensure these core functionalities are working correctly. This section provides a step-by-step guide for verifying map creation, localization, and navigation on your OpenAMR robot.
 
-#### Setting Up and Checking Mapping
+#### Setting up and checking mapping
 
-1.  **SLAM Configuration:** Configure the Simultaneous Localization and Mapping (SLAM) algorithm using ROS tools. Common options include GMapping or Cartographer. Refer to the chosen SLAM package documentation for specific instructions.
+1.  **SLAM configuration:** Configure the Simultaneous Localization and Mapping (SLAM) algorithm using ROS tools. We use amcl_package and gmapping_package for these tasks.
     
-2.  **Map Building:** Drive your OpenAMR robot in a controlled manner throughout its operational environment. The SLAM algorithm will progressively build a map based on sensor data (typically laser scanner information). Ensure the robot covers all areas of interest for complete map coverage.
+2.  **Map building:** Drive your OpenAMR robot in a controlled manner throughout its operational environment. The SLAM algorithm will progressively build a map based on sensor data (typically laser scanner information). Ensure the robot covers all areas of interest for complete map coverage.
     
-3.  **Map Visualization:** Use RViz, a ROS visualization tool, to view the generated map. Verify if the map accurately represents the environment, including walls, obstacles, and open spaces. Look for inconsistencies or missing areas that might require additional mapping runs.
+3.  **Map visualization:** Use RViz, a ROS visualization tool, to view the generated map. Verify if the map accurately represents the environment, including walls, obstacles, and open spaces. Look for inconsistencies or missing areas that might require additional mapping runs.
     
-4.  **Map Saving and Loading:** Save the generated map to a file for future use. Test the functionality by loading the saved map and verifying if the robot correctly positions itself within the pre-built map.
+4.  **Map saving and loading:** Save the generated map to a file for future use. Test the functionality by loading the saved map and verifying if the robot correctly positions itself within the pre-built map.
     
 
-#### Verifying Robot Navigation
+#### Verifying robot navigation
 
-1.  **Goal Setting:** Define goals for the robot using navigation tools like RViz. These goals specify desired locations within the map that the robot should navigate towards.
+1.  **Goal setting:** Define goals for the robot using navigation tools like RViz. These goals specify desired locations within the map that the robot should navigate towards.
     
-2.  **Navigation Execution:** Command the robot to navigate towards the set goals. Observe its behavior:
+2.  **Navigation execution:** Command the robot to navigate towards the set goals. Observe its behavior:
     
-    *   **Path Planning:** Does the robot plan a feasible path to the goal, avoiding obstacles in the map?
+    *   **Path planning:** Does the robot plan a feasible path to the goal, avoiding obstacles in the map?
         
-    *   **Localization Accuracy:** Does the robot maintain accurate localization within the map during navigation?
+    *   **Localization accuracy:** Does the robot maintain accurate localization within the map during navigation?
         
-    *   **Motion Control:** Does the robot execute smooth and controlled movements to reach the goal?
+    *   **Motion control:** Does the robot execute smooth and controlled movements to reach the goal?
         
-3.  **Testing in Different Environments:** Evaluate the navigation performance in various scenarios with varying complexities and potential obstacles. This helps identify limitations and areas for improvement.
-    
-4.  **Troubleshooting Issues:** If unexpected behavior occurs, analyze the navigation logs and sensor data to pinpoint the cause. Common problems could be inaccurate maps, sensor malfunctions, or path planning failures.
+3.  **Testing in different environments:** Evaluate the navigation performance in various scenarios with varying complexities and potential obstacles. This helps identify limitations and areas for improvement.
 
 By following these steps, you'll ensure that your mapping and navigation systems are  configured correctly. (use linorobot instructions for [mapping](https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map) and [navigation](https://github.com/linorobot/linorobot/wiki/7.-Autonomous-Navigation))
