@@ -9,7 +9,7 @@ This tutorial provides a comprehensive guide to establishing a solid foundation 
 
 ### Process
 
-Hardware Assembly: Refer to the Linorobot tutorial for detailed instructions on assembling the robot's physical components. Ensure compatibility with BLDC motors, encoders, and ZD drivers.
+Hardware assembly: Refer to the Linorobot tutorial for detailed instructions on assembling the robot's physical components. Ensure compatibility with BLDC motors, encoders, and ZD drivers.
 
 Scheme
 
@@ -17,9 +17,9 @@ Scheme
 
 PID Tuning: Utilize the lino\_pid tool to optimize the PID controller parameters for your specific hardware setup. This is crucial for achieving desired robot performance.
 
-ROS Integration: Configure the ROS navigation stack to communicate with the Teensy board via rosserial\_python.
+ROS integration: Configure the ROS navigation stack to communicate with the Teensy board via rosserial\_python.
 
-Code Upload: Flash the base controller code onto the Teensy board. This code translates velocity commands from ROS into PWM signals for motor control.
+Code upload: Flash the base controller code onto the Teensy board. This code translates velocity commands from ROS into PWM signals for motor control.
 
 Please use [Linorobot's instructions](https://github.com/linorobot/linorobot/wiki/2.-Base-Controller) to load HW onto your board. 
 
