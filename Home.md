@@ -1,1 +1,7 @@
-Welcome to the OpenAMR wiki!
+The whole tutorial is sectioned into different topics in reference to ROS Navigation Stack robot requirements. Click [here](https://github.com/openAMRobot/OpenAMR/wiki/Getting-started) here to get started.
+
+1.  [Getting Started](https://github.com/openAMRobot/OpenAMR/wiki/Getting-started)
+    
+2.  [Setup your robot](https://github.com/openAMRobot/OpenAMR/wiki/Setup-your-robot)
+    
+3.  [User interface](https://github.com/openAMRobot/OpenAMR/wiki/User-interface)
