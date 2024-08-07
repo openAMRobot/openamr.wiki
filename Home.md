@@ -2,6 +2,6 @@ The whole tutorial is sectioned into different topics in reference to ROS Naviga
 
 1.  [Getting Started](https://github.com/openAMRobot/OpenAMR/wiki/Getting-started)
     
-2.  [Setup your robot](https://github.com/openAMRobot/OpenAMR/wiki/Setup-your-autonomous-mobile-robot)
+2.  [Setup your robot](https://github.com/openAMRobot/OpenAMR/wiki/Setup-your-robot)
     
 3.  [User interface](https://github.com/openAMRobot/OpenAMR/wiki/User-interface)
