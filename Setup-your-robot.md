@@ -1,6 +1,6 @@
 # Setup your openAMR
 
-1 Load firmware into your Teensy: Base controller setup
+1. Load firmware into your Teensy: Base controller setup
 ----------------------------------------------
 
 ### Overview
@@ -31,7 +31,7 @@ We want to provide our PCB for work with motor drivers, range sensors, etc
 
 By following these steps and leveraging the openAMR project, you can build a robust and customizable mobile robot platform.
 
-2 Software configuration verification
+2. Software configuration verification
 ----------------
 
 ### Odometry: determining your robot's position
