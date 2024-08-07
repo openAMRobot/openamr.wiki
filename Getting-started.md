@@ -44,7 +44,7 @@ Clone the rosme repository and install it
 
 This downloads the rosme repository and runs its installation script.
 
-**2.2 Install Robot Packages and Repositories (some scripts may be deprecated, we are working on them)**
+**2.2 Install Robot Packages and Repositories (!WARNING! some libraries in the Linorobot project may be deprecated. We will fix them in the next realize)**
 
 **Robot's computer:**
 
@@ -142,7 +142,7 @@ Source the .bashrc file on both computers to apply the environment variables:
 *   Create udev rules to automatically recognize the robot's hardware (base and lidar) when connected to the computer.
     
 
-**Steps: (some scripts may be deprecated, we are working on them)**
+**Steps: (!WARNING! some libraries in the Linorobot project may be deprecated. We will fix them in the next realize)****
 
 Run the following command on the robot's computer to generate the udev rules:
 
