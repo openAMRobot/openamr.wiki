@@ -1,6 +1,6 @@
 # Setup your openAMR
 
-1 Load HW into your PCB: Base controller setup
+1 Load firmware into your Teensy: Base controller setup
 ----------------------------------------------
 
 ### Overview
