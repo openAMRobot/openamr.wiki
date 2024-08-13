@@ -1,6 +1,7 @@
 # Setup your openAMR
 
-1. Load firmware into your Teensy: Base controller setup
+
+## 1. Load firmware into your Teensy: Base controller setup
 ----------------------------------------------
 
 ### Overview
@@ -31,7 +32,7 @@ We want to provide our PCB for work with motor drivers, range sensors, etc
 
 By following these steps and leveraging the openAMR project, you can build a robust and customizable mobile robot platform.
 
-2. Software configuration verification
+## 2. Software configuration verification
 ----------------
 
 ### Odometry: determining your robot's position
@@ -102,7 +103,7 @@ TF (Transform) is a fundamental component of the ROS ecosystem, providing a fram
 
 By following these steps, you'll ensure that your openAMR TFs are configured correctly. This mean spatial relationships between your robot’s subsystems and sensors (use [linorobot instruction](https://github.com/linorobot/linorobot/wiki/5.-TF))
 
-3 Check map and navigation
+## 3 Check map and navigation
 --------------------------
 Creating accurate maps, achieving reliable robot localization within those maps, and executing efficient navigation are fundamental capabilities for any autonomous robot. Before attempting complex tasks, it's crucial to ensure these core functionalities are working correctly. This section provides a step-by-step guide for verifying map creation, localization, and navigation on your OpenAMR robot.
 
