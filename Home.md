@@ -5,3 +5,5 @@ The whole tutorial is sectioned into different topics in reference to ROS Naviga
 2.  [Setup your robot](https://github.com/openAMRobot/OpenAMR/wiki/Setup-your-robot)
     
 3.  [User interface](https://github.com/openAMRobot/OpenAMR/wiki/User-interface)
+
+[![Support on Patreon - Supporter Tier – €5/month](https://img.shields.io/badge/Support%20on-Patreon-orange)](https://www.patreon.com/cw/Botshare)
